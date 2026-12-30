@@ -1,7 +1,7 @@
 # Credit-xai-loan-explanations
 Exact Shapley PD explanations (pp), 7% manual-review routing, expected net value comparison (EUR), and payment scenario testing on two loan applications.
 
-# Week 10 — Explain Two New Loan Files
+# Explain Two New Loan Files
 
 Explainable AI walkthrough for two fictional loan applications (`N01`, `N02`) using the Lecture 10 four-row scoring rule (`utilization >= 60%` and `past late`), exact two-feature Shapley attributions, expected value analysis, and payment scenario testing.
 
